@@ -1,4 +1,3 @@
-import React from "react";
 import { OptionPicker } from "./OptionPicker";
 import type {
   BoothOptions,
